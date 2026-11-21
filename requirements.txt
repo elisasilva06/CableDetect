@@ -1,0 +1,11 @@
+
+# CableDetect - Dependências Python
+
+# Interface web
+streamlit
+
+# Processamento numérico
+numpy
+
+# Gráficos e representações visuais
+plotly

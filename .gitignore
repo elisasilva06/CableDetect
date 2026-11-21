@@ -1,0 +1,23 @@
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Cache e arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Configurações locais do editor
+.vscode/
+
+# Cache de testes
+.pytest_cache/
+
+# Arquivos temporários
+*.log
+*.tmp
